@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Interactieve archiefkaart van de Papoea Erfgoed Beeldcollectie, geordend volgens de huidige provincies van Papua." />
+    <title>Archiefkaart · Papua Heritage</title>
+    <script>
+      if (new URLSearchParams(window.location.search).get("embed") === "1") {
+        document.documentElement.classList.add("embed-mode");
+      }
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#archiefkaart">Ga naar de archiefkaart</a>
+
+    <header class="masthead">
+      <a class="brand" href="https://www.papuaheritage.com/" target="_blank" rel="noopener">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>
+          <strong>Papua Heritage</strong>
+          <small>Papoea Erfgoed Beeldcollectie</small>
+        </span>
+      </a>
+      <a class="quiet-link" href="https://www.papuaheritage.com/" target="_blank" rel="noopener">
+        Naar de hoofdsite <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="intro-title">
+        <div class="intro-copy">
+          <p class="eyebrow">Interactieve archiefkaart</p>
+          <h1 id="intro-title">Verken de historische beeldcollectie per gebied</h1>
+          <p class="lede">
+            Kies een provincie op de kaart en ga vandaar naar de beschikbare regentschappen en deelcollecties.
+            De indeling volgt de collectie zoals die nu op Papua Heritage staat.
+          </p>
+          <a class="primary-action" href="#archiefkaart" data-select-province="papua-selatan">
+            Begin bij Papua Selatan <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+        <div class="intro-note" aria-label="Over deze kaart">
+          <span class="note-number">6</span>
+          <p><strong>huidige provincies</strong><br />met alleen bevestigde collectie-ingangen</p>
+        </div>
+      </section>
+
+      <section class="explorer" id="archiefkaart" aria-labelledby="explorer-title">
+        <div class="explorer-heading">
+          <div>
+            <p class="eyebrow">De collectie verkennen</p>
+            <h2 id="explorer-title"><span aria-hidden="true">✦</span> Klik op een gekleurd gebied of gebruik de provincienamen</h2>
+          </div>
+        </div>
+
+        <div class="explorer-grid">
+          <div class="map-card">
+            <div class="card-kicker"><span>01</span> Kies een provincie</div>
+            <div class="map-shell" id="map-shell" aria-live="polite">
+              <div class="map-loading">Kaart wordt geladen…</div>
+            </div>
+            <div class="province-controls" id="province-controls" aria-label="Provincies van Papua"></div>
+          </div>
+
+          <aside class="collection-panel" id="collection-panel" aria-live="polite">
+            <div class="panel-placeholder">Collectiegegevens worden geladen…</div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="context" aria-labelledby="context-title">
+        <div>
+          <p class="eyebrow">Over de indeling</p>
+          <h2 id="context-title">Een geografische ingang, geen nieuwe catalogus</h2>
+        </div>
+        <p>
+          Deze kaart verwijst naar de bestaande pagina’s van Papua Heritage. Waar de collectie een provincie verder
+          onderverdeelt, verschijnen regentschappen of samengevoegde gebieden. Persoonlijke deelcollecties zijn alleen
+          opgenomen waar ze al als afzonderlijke pagina beschikbaar zijn.
+        </p>
+        <a class="text-action" href="https://www.papuaheritage.com/" target="_blank" rel="noopener">
+          Open de volledige beeldcollectie <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <p>Papua Heritage · Papoea Erfgoed Beeldcollectie</p>
+      <p class="attribution">
+        Kaartbasis: Envapid; mapdata Twotwofourtysix; kleurenschema Wantok,
+        <a href="https://commons.wikimedia.org/wiki/File:Indonesian_administrative_divisions_in_Western_New_Guinea_(2023).svg" target="_blank" rel="noopener">Wikimedia Commons</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Kleuren aangepast.
+      </p>
+    </footer>
+  </body>
+</html>
