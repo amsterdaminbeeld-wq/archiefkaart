@@ -2,7 +2,7 @@ const provinces = [
   {
     id: "papua-barat-daya",
     name: "Papua Barat Daya",
-    subtitle: "Zuidwest-Papoea",
+    subtitle: "baratDayaSubtitle",
     sourceColor: "#1ee7b8",
     color: "#c39b56",
     landingUrl: "https://www.papuaheritage.com/papua-barat-daya",
@@ -12,7 +12,7 @@ const provinces = [
   {
     id: "papua-barat",
     name: "Papua Barat",
-    subtitle: "West-Papoea",
+    subtitle: "baratSubtitle",
     sourceColor: "#a7c20f",
     color: "#8a8061",
     landingUrl: "https://www.papuaheritage.com/papua-barat",
@@ -22,52 +22,52 @@ const provinces = [
   {
     id: "papua-tengah",
     name: "Papua Tengah",
-    subtitle: "Centraal-Papoea",
+    subtitle: "tengahSubtitle",
     sourceColor: "#10aeb1",
     color: "#9a6655",
     landingUrl: "https://www.papuaheritage.com/papua-tengah",
-    intro: "Deze provincie is in de collectie verder ontsloten via drie samengevoegde regentschapspagina’s en de provinciepagina voor Nabire.",
+    intro: "tengahIntro",
     groups: [
-      { id: "nabire", title: "Nabire", note: "Op de provinciepagina", url: "https://www.papuaheritage.com/papua-tengah" },
-      { id: "paniai-dogiyai-deiyai", title: "Paniai / Dogiyai / Deiyai", note: "Samengevoegde regentschappen", url: "https://www.papuaheritage.com/papua-tengah/paniai-dogiyai-deiyai" },
-      { id: "intan-jaya-puncak-puncak-jaya", title: "Intan Jaya / Puncak / Puncak Jaya", note: "Samengevoegde regentschappen", url: "https://www.papuaheritage.com/papua-tengah/intan-jaya-puncak-puncak-jaya" },
-      { id: "mimika", title: "Mimika", note: "Regentschap", url: "https://www.papuaheritage.com/papua-tengah/mimika" }
+      { id: "nabire", title: "Nabire", note: "onProvince", url: "https://www.papuaheritage.com/papua-tengah" },
+      { id: "paniai-dogiyai-deiyai", title: "Paniai / Dogiyai / Deiyai", note: "regencies", url: "https://www.papuaheritage.com/papua-tengah/paniai-dogiyai-deiyai" },
+      { id: "intan-jaya-puncak-puncak-jaya", title: "Intan Jaya / Puncak / Puncak Jaya", note: "regencies", url: "https://www.papuaheritage.com/papua-tengah/intan-jaya-puncak-puncak-jaya" },
+      { id: "mimika", title: "Mimika", note: "regency", url: "https://www.papuaheritage.com/papua-tengah/mimika" }
     ]
   },
   {
     id: "papua",
     name: "Papua",
-    subtitle: "Provincie Papoea",
+    subtitle: "papuaSubtitle",
     sourceColor: "#9672c9",
     color: "#647f7b",
     landingUrl: "https://www.papuaheritage.com/papua-provinsi",
-    intro: "De collectie is voor deze provincie onderverdeeld in vier bestaande pagina’s voor regentschappen en steden.",
+    intro: "papuaIntro",
     groups: [
-      { id: "waropen-yapen-biak-numfor", title: "Waropen / Yapen / Biak-Numfor", note: "Samengevoegde regentschappen", url: "https://www.papuaheritage.com/papua-provinsi/waropen-yapen-biak-numfor" },
-      { id: "sarmi-mamberamo-raya", title: "Sarmi / Mamberamo Raya", note: "Samengevoegde regentschappen", url: "https://www.papuaheritage.com/papua-provinsi/sarmi-mamberamo-raya" },
-      { id: "jayapura-kota-jayapura", title: "Jayapura / Kota Jayapura", note: "Regentschap en stad", url: "https://www.papuaheritage.com/papua-provinsi/jayapura-kota-jayapura" },
-      { id: "keerom", title: "Keerom", note: "Regentschap", url: "https://www.papuaheritage.com/papua-provinsi/keerom" }
+      { id: "waropen-yapen-biak-numfor", title: "Waropen / Yapen / Biak-Numfor", note: "regencies", url: "https://www.papuaheritage.com/papua-provinsi/waropen-yapen-biak-numfor" },
+      { id: "sarmi-mamberamo-raya", title: "Sarmi / Mamberamo Raya", note: "regencies", url: "https://www.papuaheritage.com/papua-provinsi/sarmi-mamberamo-raya" },
+      { id: "jayapura-kota-jayapura", title: "Jayapura / Kota Jayapura", note: "regencyCity", url: "https://www.papuaheritage.com/papua-provinsi/jayapura-kota-jayapura" },
+      { id: "keerom", title: "Keerom", note: "regency", url: "https://www.papuaheritage.com/papua-provinsi/keerom" }
     ]
   },
   {
     id: "papua-pegunungan",
     name: "Papua Pegunungan",
-    subtitle: "Op de website: Pegunungan Tengah",
+    subtitle: "pegununganSubtitle",
     sourceColor: "#1186e5",
     color: "#786b87",
     landingUrl: "https://www.papuaheritage.com/pegunungan-tengah",
-    intro: "De collectie gebruikt de titel ‘Pegunungan Tengah’ en biedt twee geografische ingangen, met drie afzonderlijke deelcollecties onder Pegunungan Bintang.",
+    intro: "pegununganIntro",
     groups: [
       {
         id: "centrale-regentschappen",
         title: "Tolikara / Lanny Jaya / Mamberamo Tengah / Jayawijaya / Yalimo / Yahukimo / Nduga",
-        note: "Samengevoegde regentschappen",
+        note: "regencies",
         url: "https://www.papuaheritage.com/pegunungan-tengah/tolikara-lanny-jaya-mamberamo-tengah-jayawijaya-yalimo-yahukimo-nduga"
       },
       {
         id: "pegunungan-bintang",
         title: "Pegunungan Bintang",
-        note: "Regentschap · 3 deelcollecties",
+        note: "regencyThree",
         url: "https://www.papuaheritage.com/pegunungan-tengah/pegunungan-bintang",
         children: [
           { title: "Jan Sneep I", url: "https://www.papuaheritage.com/pegunungan-tengah/pegunungan-bintang/jan-sneep-i" },
@@ -80,17 +80,17 @@ const provinces = [
   {
     id: "papua-selatan",
     name: "Papua Selatan",
-    subtitle: "Zuid-Papoea",
+    subtitle: "selatanSubtitle",
     sourceColor: "#519b50",
     color: "#5f745b",
     landingUrl: "https://www.papuaheritage.com/papua-selatan",
-    intro: "De collectie biedt een afzonderlijke ingang voor Merauke en een gezamenlijke pagina voor Asmat, Mappi en Boven Digoel, met acht persoonlijke deelcollecties.",
+    intro: "selatanIntro",
     groups: [
-      { id: "merauke", title: "Merauke", note: "Regentschap", url: "https://www.papuaheritage.com/papua-selatan/merauke" },
+      { id: "merauke", title: "Merauke", note: "regency", url: "https://www.papuaheritage.com/papua-selatan/merauke" },
       {
         id: "asmat-mappi-boven-digoel",
         title: "Asmat / Mappi / Boven Digoel",
-        note: "Samengevoegde regentschappen · 8 deelcollecties",
+        note: "regenciesEight",
         url: "https://www.papuaheritage.com/papua-selatan/asmat-mappi-boven-digoel",
         children: [
           { title: "Kees van Kessel I", url: "https://www.papuaheritage.com/papua-selatan/asmat-mappi-boven-digoel/kees-van-kessel-i" },
@@ -112,25 +112,53 @@ const sourceColorMap = new Map(provinces.map((province) => [province.sourceColor
 const controls = document.querySelector("#province-controls");
 const panel = document.querySelector("#collection-panel");
 const mapShell = document.querySelector("#map-shell");
-let selectedProvinceId = "papua-selatan";
+const languagePicker = document.querySelector("#map-language");
+let language = "nl";
+let selectedProvinceId = "papua-barat-daya";
+
+function translate(key) {
+  return translations[language][key];
+}
+
+function countLabel(key, count) {
+  const [singular, plural = singular] = translate(key).split("|");
+  return (count === 1 ? singular : plural).replace("{n}", count);
+}
+
+function renderLanguage() {
+  document.documentElement.lang = language;
+  languagePicker.value = language;
+  document.title = translate("title");
+  document.querySelector('meta[name="description"]').content = translate("description");
+  document.querySelectorAll("[data-text]").forEach((element) => {
+    element.textContent = translate(element.dataset.text);
+  });
+  document.querySelectorAll("[data-label]").forEach((element) => {
+    element.setAttribute("aria-label", translate(element.dataset.label));
+  });
+  mapShell.querySelector("svg")?.setAttribute("aria-label", translate("mapLabel"));
+  const mapError = mapShell.querySelector("[data-map-error]");
+  if (mapError) mapError.textContent = translate("mapError");
+  renderPanel(selectedProvinceId);
+}
 
 function countChildren(province) {
   return province.groups.reduce((total, group) => total + (group.children?.length || 0), 0);
 }
 
 function panelMeta(province) {
-  const groupLabel = `${province.groups.length} ${province.groups.length === 1 ? "collectie-ingang" : "collectie-ingangen"}`;
+  const groupLabel = countLabel("entries", province.groups.length);
   const childCount = countChildren(province);
-  return childCount ? `${groupLabel} · ${childCount} deelcollecties` : groupLabel;
+  return childCount ? `${groupLabel} · ${countLabel("children", childCount)}` : groupLabel;
 }
 
 function groupMarkup(group) {
   const places = group.places?.length
-    ? `<ul class="place-list" aria-label="Genoemde collectiegebieden">${group.places.map((place) => `<li>${place}</li>`).join("")}</ul>`
+    ? `<ul class="place-list" aria-label="${translate("places")}">${group.places.map((place) => `<li>${place}</li>`).join("")}</ul>`
     : "";
   const children = group.children?.length
     ? `<details class="subcollections" open>
-        <summary>${group.children.length} persoonlijke deelcollecties</summary>
+        <summary>${countLabel("personal", group.children.length)}</summary>
         <div class="subcollection-links">
           ${group.children.map((child) => `<a href="${child.url}" target="_blank" rel="noopener">${child.title} <span aria-hidden="true">↗</span></a>`).join("")}
         </div>
@@ -138,7 +166,7 @@ function groupMarkup(group) {
     : "";
   return `<article class="collection-item" id="group-${group.id}">
     <a class="collection-link" href="${group.url}" target="_blank" rel="noopener">
-      <span><strong>${group.title}</strong><small>${group.note}</small></span>
+      <span><strong>${group.title}</strong><small>${translate(group.note)}</small></span>
       <span class="collection-arrow" aria-hidden="true">↗</span>
     </a>
     ${places}${children}
@@ -149,9 +177,9 @@ function renderPanel(provinceId) {
   const province = provinceById.get(provinceId);
   if (!province) return;
   const hasCollectionPages = province.groups.length > 0;
-  const panelLabel = hasCollectionPages ? "02 · Beschikbare collectie" : "02 · Provinciepagina";
+  const panelLabel = translate(hasCollectionPages ? "available" : "provincePage");
   const meta = hasCollectionPages ? `<span class="panel-meta">${panelMeta(province)}</span>` : "";
-  const intro = province.intro ? `<p class="province-intro">${province.intro}</p>` : "";
+  const intro = province.intro ? `<p class="province-intro">${translate(province.intro)}</p>` : "";
   const collectionList = hasCollectionPages
     ? `<div class="collection-list">${province.groups.map(groupMarkup).join("")}</div>`
     : "";
@@ -163,9 +191,9 @@ function renderPanel(provinceId) {
       ${meta}
     </div>
     <h3>${province.name}</h3>
-    <p class="province-subtitle">${province.subtitle}</p>
+    <p class="province-subtitle">${translate(province.subtitle)}</p>
     ${intro}
-    <a class="province-landing" href="${province.landingUrl}" target="_blank" rel="noopener">Open provinciepagina <span aria-hidden="true">↗</span></a>
+    <a class="province-landing" href="${province.landingUrl}" target="_blank" rel="noopener">${translate("openProvince")} <span aria-hidden="true">↗</span></a>
     ${collectionList}`;
 
   controls.querySelectorAll(".province-button").forEach((button) => {
@@ -204,7 +232,7 @@ async function loadMap() {
     svg.removeAttribute("width");
     svg.removeAttribute("height");
     svg.setAttribute("role", "img");
-    svg.setAttribute("aria-label", "Kaart van de zes huidige provincies in westelijk Nieuw-Guinea");
+    svg.setAttribute("aria-label", translate("mapLabel"));
 
     svg.querySelectorAll("path").forEach((path) => {
       const style = path.getAttribute("style") || "";
@@ -232,7 +260,7 @@ async function loadMap() {
     mapShell.replaceChildren(interactiveSvg);
     updateMapState();
   } catch (error) {
-    mapShell.innerHTML = `<p class="map-loading">De kaart kon niet worden geladen. Gebruik de provincienamen hieronder.</p>`;
+    mapShell.innerHTML = `<p class="map-loading" data-map-error>${translate("mapError")}</p>`;
   }
 }
 
@@ -240,6 +268,14 @@ document.querySelectorAll("[data-select-province]").forEach((link) => {
   link.addEventListener("click", () => renderPanel(link.dataset.selectProvince));
 });
 
+const requestedLanguage = new URLSearchParams(location.search).get("lang");
+if (Object.hasOwn(translations, requestedLanguage)) language = requestedLanguage;
+
+languagePicker.addEventListener("change", () => {
+  language = languagePicker.value;
+  renderLanguage();
+});
+
 renderControls();
-renderPanel(selectedProvinceId);
+renderLanguage();
 loadMap();

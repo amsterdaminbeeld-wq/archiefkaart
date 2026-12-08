@@ -637,3 +637,28 @@ footer p { margin: 0; }
     min-height: 0;
   }
 }
+
+.explorer-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+}
+
+.language-picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.language-picker select {
+  max-width: 100%;
+  border: 1px solid currentColor;
+  border-radius: 0.35rem;
+  padding: 0.3rem 0.4rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
